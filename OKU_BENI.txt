@@ -1,0 +1,20 @@
+BURÇ PUSULASI — gerçek bildirim, kilit ekranında (tek telefon)
+
+BİR KEZ
+1. Dosyaları GitHub'a yükleyin, linki çekim telefonunda Chrome ile açın.
+2. Yeşil "Telefona uygulama olarak yükle" (ya da ⋮ > Ana ekrana ekle > Yükle).
+3. Ana ekrandaki "Burç Pusulası" ikonundan açın.
+
+ÇEKİMDE
+1. Uygulamada sağ üstteki silik ⚙ > "Bildirimi gönder". (İlk seferde izin ister > İzin ver.)
+2. Telefonu kilitleyin (güç tuşu).
+3. Ekran yanınca bildirim gerçek kilit ekranında durur.
+4. Tekrar: bildirimi kaydırıp silin, 1'den tekrarlayın.
+
+GÖRÜNMEZSE (telefon ayarı)
+- Kilit ekranında bildirimler: "Tüm içeriği göster".
+- Pixel'de: Bildirimler > Kilit ekranında "Görülen bildirimleri gizle" KAPALI olsun.
+- Rahatsız Etme kapalı.
+- Sahne sabahsa: Tarih ve saat > otomatiği kapatıp saati sabaha alın.
+
+Yazılar: veri.js
